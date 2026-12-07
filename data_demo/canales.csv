@@ -1,0 +1,3 @@
+canal_id,nombre_canal,comision_porcentaje,es_dato_simulado
+CH01,Presencial,0.05,True
+CH02,Online,0.12,True

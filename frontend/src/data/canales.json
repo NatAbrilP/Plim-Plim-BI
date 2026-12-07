@@ -1,0 +1,14 @@
+[
+    {
+        "canal_id":"CH01",
+        "nombre_canal":"Presencial",
+        "comision_porcentaje":0.05,
+        "es_dato_simulado":true
+    },
+    {
+        "canal_id":"CH02",
+        "nombre_canal":"Online",
+        "comision_porcentaje":0.12,
+        "es_dato_simulado":true
+    }
+]

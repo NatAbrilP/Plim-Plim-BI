@@ -1,0 +1,32 @@
+[
+    {
+        "evento_id":"EV01",
+        "meta_facturacion_ars":1200000.0,
+        "meta_unidades":500,
+        "es_dato_simulado":true
+    },
+    {
+        "evento_id":"EV02",
+        "meta_facturacion_ars":800000.0,
+        "meta_unidades":400,
+        "es_dato_simulado":true
+    },
+    {
+        "evento_id":"EV03",
+        "meta_facturacion_ars":500000.0,
+        "meta_unidades":300,
+        "es_dato_simulado":true
+    },
+    {
+        "evento_id":"EV04",
+        "meta_facturacion_ars":1500000.0,
+        "meta_unidades":700,
+        "es_dato_simulado":true
+    },
+    {
+        "evento_id":"EV05",
+        "meta_facturacion_ars":2000000.0,
+        "meta_unidades":1000,
+        "es_dato_simulado":true
+    }
+]

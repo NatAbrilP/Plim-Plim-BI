@@ -1,0 +1,4 @@
+ubicacion_id,nombre_ubicacion,es_dato_simulado
+LOC01,Depósito Central,True
+LOC02,Puestos de Eventos,True
+LOC03,Canal Virtual,True

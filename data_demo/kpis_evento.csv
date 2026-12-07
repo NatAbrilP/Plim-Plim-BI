@@ -1,0 +1,6 @@
+evento_id,fact_bruta_ars,descuentos_ars,fact_neta_ars,costos_ars,unidades_vendidas,tickets_emitidos,meta_facturacion_ars,meta_unidades,es_dato_simulado,cumplimiento_facturacion_pct,ticket_promedio_ars,margen_bruto_pct
+EV01,106375.34,0.0,106375.34,52266.44,695,25,1200000.0,500,True,8.86,4255.01,50.87
+EV02,554873.435,0.0,554873.435,226180.44,307,30,800000.0,400,True,69.36,18495.78,59.24
+EV03,110644.364,0.0,110644.364,44777.21,47,25,500000.0,300,True,22.13,4425.77,59.53
+EV04,46186.29,0.0,46186.29,24173.85,225,15,1500000.0,700,True,3.08,3079.09,47.66
+EV05,1418699.3,212804.25,1205895.05,576200.66,505,25,2000000.0,1000,True,60.29,48235.8,52.22

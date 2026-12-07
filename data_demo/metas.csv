@@ -1,0 +1,6 @@
+evento_id,meta_facturacion_ars,meta_unidades,es_dato_simulado
+EV01,1200000.0,500,True
+EV02,800000.0,400,True
+EV03,500000.0,300,True
+EV04,1500000.0,700,True
+EV05,2000000.0,1000,True

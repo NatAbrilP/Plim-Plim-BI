@@ -1,0 +1,6 @@
+evento_id,nombre_evento,canal_id,descripcion_escenario,es_dato_simulado
+EV01,Show Teatral Luna Park,CH01,a) Evento teatral con excelente venta de merchandising impulsivo,True
+EV02,Feria Familiar Maternidad y Bebés,CH01,b) Evento familiar enfocado en bebés (0-11m) con brecha detectada en el surtido disponible,True
+EV03,Feria Distrital Baja Rotación,CH01,c) Feria de baja rotación. Mucho stock restante acumulado,True
+EV04,Activación Día de la Niñez Parque Centenario,CH01,d) Gran éxito de convocatoria con quiebre de stock en talles estrella y demanda perdida,True
+EV05,Campaña CyberPlim Virtual,CH02,e) Canal online con promociones exclusivas y descuentos aplicados por la plataforma,True

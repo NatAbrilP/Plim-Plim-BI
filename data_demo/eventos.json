@@ -1,0 +1,37 @@
+[
+    {
+        "evento_id":"EV01",
+        "nombre_evento":"Show Teatral Luna Park",
+        "canal_id":"CH01",
+        "descripcion_escenario":"a) Evento teatral con excelente venta de merchandising impulsivo",
+        "es_dato_simulado":true
+    },
+    {
+        "evento_id":"EV02",
+        "nombre_evento":"Feria Familiar Maternidad y Bebés",
+        "canal_id":"CH01",
+        "descripcion_escenario":"b) Evento familiar enfocado en bebés (0-11m) con brecha detectada en el surtido disponible",
+        "es_dato_simulado":true
+    },
+    {
+        "evento_id":"EV03",
+        "nombre_evento":"Feria Distrital Baja Rotación",
+        "canal_id":"CH01",
+        "descripcion_escenario":"c) Feria de baja rotación. Mucho stock restante acumulado",
+        "es_dato_simulado":true
+    },
+    {
+        "evento_id":"EV04",
+        "nombre_evento":"Activación Día de la Niñez Parque Centenario",
+        "canal_id":"CH01",
+        "descripcion_escenario":"d) Gran éxito de convocatoria con quiebre de stock en talles estrella y demanda perdida",
+        "es_dato_simulado":true
+    },
+    {
+        "evento_id":"EV05",
+        "nombre_evento":"Campaña CyberPlim Virtual",
+        "canal_id":"CH02",
+        "descripcion_escenario":"e) Canal online con promociones exclusivas y descuentos aplicados por la plataforma",
+        "es_dato_simulado":true
+    }
+]
