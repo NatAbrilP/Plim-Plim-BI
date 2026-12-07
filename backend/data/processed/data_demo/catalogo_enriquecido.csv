@@ -1,0 +1,14 @@
+product_id,nombre,precio_num,costo_unitario_sim,stock_minimo_sim,rango_etario_objetivo
+PROD-100,Combo Plim Plim Fiesta Premium,1500.0,750.0,20,12-35m
+PROD-101,Peluche Plim Plim Gigante Bordado,4500.0,2200.0,10,0-11m
+PROD-102,Libro para colorear Héroes,800.0,,35,36-59m
+PROD-103,Remera Plim Plim Algodón,2500.0,1200.0,20,12-35m
+PROD-104,Manta Polar Plim Plim Cuna,3500.0,1600.0,15,0-11m
+PROD-105,Rompecabezas de Madera Didáctico,1800.0,900.0,20,36-59m
+PROD-106,Zapatillas Deportivas Azules,5500.0,2750.0,10,60-95m
+PROD-107,Burbujero de Cotillón Burbujas,400.0,200.0,100,12-35m
+PROD-108,Mazo de Cartas Plim Plim,600.0,300.0,50,60-95m
+PROD-109,Banderín de Decoración Guirnalda,900.0,,40,12-35m
+PROD-110,Toalla de Baño Infantil,2800.0,1300.0,15,0-11m
+PROD-111,Imprimible PDF de Cumpleaños,1200.0,300.0,5,36-59m
+,Producto Fantasma Sin ID,999.0,450.0,0,12-35m

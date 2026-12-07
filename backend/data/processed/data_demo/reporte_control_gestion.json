@@ -1,0 +1,139 @@
+{
+    "diagnostico_calidad": {
+        "productos_activos_catalogo": 12,
+        "productos_cuarentenados_sin_id": 1,
+        "productos_bloqueados_sin_costo": 2
+    },
+    "alertas_control_gestion": {
+        "productos_con_margen_bajo_45_porc": 0,
+        "lista_productos_alerta_margen": []
+    },
+    "desempeño_categorias": [
+        {
+            "categoria": "cartas",
+            "ingresos_netos": 8250.0,
+            "unidades_vendidas": 15,
+            "margen_bruto_categoria": 3750.0,
+            "gmroi": 0.20833333333333334
+        },
+        {
+            "categoria": "combos",
+            "ingresos_netos": 7500.0,
+            "unidades_vendidas": 5,
+            "margen_bruto_categoria": 3750.0,
+            "gmroi": 0.1
+        },
+        {
+            "categoria": "cotillón",
+            "ingresos_netos": 8000.0,
+            "unidades_vendidas": 20,
+            "margen_bruto_categoria": 4000.0,
+            "gmroi": 0.13333333333333333
+        },
+        {
+            "categoria": "decoración",
+            "ingresos_netos": 10800.0,
+            "unidades_vendidas": 12,
+            "margen_bruto_categoria": 10800.0,
+            "gmroi": NaN
+        },
+        {
+            "categoria": "juguetes",
+            "ingresos_netos": 10500.0,
+            "unidades_vendidas": 6,
+            "margen_bruto_categoria": 5100.0,
+            "gmroi": 0.1259259259259259
+        },
+        {
+            "categoria": "libros",
+            "ingresos_netos": 8000.0,
+            "unidades_vendidas": 10,
+            "margen_bruto_categoria": 8000.0,
+            "gmroi": NaN
+        },
+        {
+            "categoria": "manta",
+            "ingresos_netos": 10500.0,
+            "unidades_vendidas": 3,
+            "margen_bruto_categoria": 5700.0,
+            "gmroi": 0.11875
+        },
+        {
+            "categoria": "peluches",
+            "ingresos_netos": 8800.0,
+            "unidades_vendidas": 2,
+            "margen_bruto_categoria": 4400.0,
+            "gmroi": 0.16666666666666666
+        },
+        {
+            "categoria": "ropa",
+            "ingresos_netos": 10000.0,
+            "unidades_vendidas": 4,
+            "margen_bruto_categoria": 5200.0,
+            "gmroi": 0.19696969696969696
+        },
+        {
+            "categoria": "zapatillas",
+            "ingresos_netos": 44000.0,
+            "unidades_vendidas": 8,
+            "margen_bruto_categoria": 22000.0,
+            "gmroi": 1.0
+        }
+    ],
+    "diagnostico_ventas": {
+        "categoria_lider_facturacion": "zapatillas",
+        "categoria_baja_facturacion": "combos"
+    },
+    "estacionalidad_trimestral": [
+        {
+            "trimestre": "2026Q4",
+            "categoria": "cartas",
+            "fact_neta_ars": 8250.0
+        },
+        {
+            "trimestre": "2026Q4",
+            "categoria": "combos",
+            "fact_neta_ars": 7500.0
+        },
+        {
+            "trimestre": "2026Q4",
+            "categoria": "cotillón",
+            "fact_neta_ars": 8000.0
+        },
+        {
+            "trimestre": "2026Q4",
+            "categoria": "juguetes",
+            "fact_neta_ars": 10500.0
+        },
+        {
+            "trimestre": "2026Q4",
+            "categoria": "libros",
+            "fact_neta_ars": 8000.0
+        },
+        {
+            "trimestre": "2026Q4",
+            "categoria": "manta",
+            "fact_neta_ars": 10500.0
+        },
+        {
+            "trimestre": "2026Q4",
+            "categoria": "peluches",
+            "fact_neta_ars": 8800.0
+        },
+        {
+            "trimestre": "2026Q4",
+            "categoria": "ropa",
+            "fact_neta_ars": 10000.0
+        },
+        {
+            "trimestre": "2026Q4",
+            "categoria": "zapatillas",
+            "fact_neta_ars": 44000.0
+        },
+        {
+            "trimestre": "NaT",
+            "categoria": "decoración",
+            "fact_neta_ars": 10800.0
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+[
+    {
+        "ubicacion_id":"LOC01",
+        "nombre_ubicacion":"Depósito Central",
+        "es_dato_simulado":true
+    },
+    {
+        "ubicacion_id":"LOC02",
+        "nombre_ubicacion":"Puestos de Eventos",
+        "es_dato_simulado":true
+    },
+    {
+        "ubicacion_id":"LOC03",
+        "nombre_ubicacion":"Canal Virtual",
+        "es_dato_simulado":true
+    }
+]

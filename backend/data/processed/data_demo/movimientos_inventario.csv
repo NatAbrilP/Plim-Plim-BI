@@ -1,0 +1,4 @@
+product_id,ubicacion_id,tipo_movimiento,cantidad_movimiento
+PROD-100,LOC01,STOCK_INICIAL,100
+PROD-101,LOC01,STOCK_INICIAL,200
+PROD-102,LOC02,TRANSFERENCIA_ENTRADA,150

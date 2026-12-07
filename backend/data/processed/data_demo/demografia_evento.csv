@@ -1,0 +1,5 @@
+evento_id,rango_etario_objetivo,porcentaje_afluencia
+EV01,0-11m,0.1
+EV01,12-35m,0.4
+EV02,0-11m,0.7
+EV05,60-95m,0.15
