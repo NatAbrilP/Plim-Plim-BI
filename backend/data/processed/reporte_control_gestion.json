@@ -1,139 +1,552 @@
 {
-    "diagnostico_calidad": {
-        "productos_activos_catalogo": 12,
-        "productos_cuarentenados_sin_id": 1,
-        "productos_bloqueados_sin_costo": 2
-    },
-    "alertas_control_gestion": {
-        "productos_con_margen_bajo_45_porc": 0,
-        "lista_productos_alerta_margen": []
-    },
-    "desempeño_categorias": [
-        {
-            "categoria": "cartas",
-            "ingresos_netos": 8250.0,
-            "unidades_vendidas": 15,
-            "margen_bruto_categoria": 3750.0,
-            "gmroi": 0.20833333333333334
-        },
-        {
-            "categoria": "combos",
-            "ingresos_netos": 7500.0,
-            "unidades_vendidas": 5,
-            "margen_bruto_categoria": 3750.0,
-            "gmroi": 0.1
-        },
-        {
-            "categoria": "cotillón",
-            "ingresos_netos": 8000.0,
-            "unidades_vendidas": 20,
-            "margen_bruto_categoria": 4000.0,
-            "gmroi": 0.13333333333333333
-        },
-        {
-            "categoria": "decoración",
-            "ingresos_netos": 10800.0,
-            "unidades_vendidas": 12,
-            "margen_bruto_categoria": 10800.0,
-            "gmroi": NaN
-        },
-        {
-            "categoria": "juguetes",
-            "ingresos_netos": 10500.0,
-            "unidades_vendidas": 6,
-            "margen_bruto_categoria": 5100.0,
-            "gmroi": 0.1259259259259259
-        },
-        {
-            "categoria": "libros",
-            "ingresos_netos": 8000.0,
-            "unidades_vendidas": 10,
-            "margen_bruto_categoria": 8000.0,
-            "gmroi": NaN
-        },
-        {
-            "categoria": "manta",
-            "ingresos_netos": 10500.0,
-            "unidades_vendidas": 3,
-            "margen_bruto_categoria": 5700.0,
-            "gmroi": 0.11875
-        },
-        {
-            "categoria": "peluches",
-            "ingresos_netos": 8800.0,
-            "unidades_vendidas": 2,
-            "margen_bruto_categoria": 4400.0,
-            "gmroi": 0.16666666666666666
-        },
-        {
-            "categoria": "ropa",
-            "ingresos_netos": 10000.0,
-            "unidades_vendidas": 4,
-            "margen_bruto_categoria": 5200.0,
-            "gmroi": 0.19696969696969696
-        },
-        {
-            "categoria": "zapatillas",
-            "ingresos_netos": 44000.0,
-            "unidades_vendidas": 8,
-            "margen_bruto_categoria": 22000.0,
-            "gmroi": 1.0
-        }
-    ],
-    "diagnostico_ventas": {
-        "categoria_lider_facturacion": "zapatillas",
-        "categoria_baja_facturacion": "combos"
-    },
-    "estacionalidad_trimestral": [
-        {
-            "trimestre": "2026Q4",
-            "categoria": "cartas",
-            "fact_neta_ars": 8250.0
-        },
-        {
-            "trimestre": "2026Q4",
-            "categoria": "combos",
-            "fact_neta_ars": 7500.0
-        },
-        {
-            "trimestre": "2026Q4",
-            "categoria": "cotillón",
-            "fact_neta_ars": 8000.0
-        },
-        {
-            "trimestre": "2026Q4",
-            "categoria": "juguetes",
-            "fact_neta_ars": 10500.0
-        },
-        {
-            "trimestre": "2026Q4",
-            "categoria": "libros",
-            "fact_neta_ars": 8000.0
-        },
-        {
-            "trimestre": "2026Q4",
-            "categoria": "manta",
-            "fact_neta_ars": 10500.0
-        },
-        {
-            "trimestre": "2026Q4",
-            "categoria": "peluches",
-            "fact_neta_ars": 8800.0
-        },
-        {
-            "trimestre": "2026Q4",
-            "categoria": "ropa",
-            "fact_neta_ars": 10000.0
-        },
-        {
-            "trimestre": "2026Q4",
-            "categoria": "zapatillas",
-            "fact_neta_ars": 44000.0
-        },
-        {
-            "trimestre": "NaT",
-            "categoria": "decoración",
-            "fact_neta_ars": 10800.0
-        }
+  "diagnostico_calidad": {
+    "productos_activos_catalogo": 207,
+    "productos_cuarentenados_sin_id": 0,
+    "productos_bloqueados_sin_costo": 90
+  },
+  "alertas_control_gestion": {
+    "productos_con_margen_bajo_45_porc": 50,
+    "lista_productos_alerta_margen": [
+      {
+        "product_id": "306880350",
+        "nombre": "Libro El mundo de las emociones",
+        "categoria": "libros",
+        "precio_num": 14499.0,
+        "costo_unitario_sim": 9390.0,
+        "margen_bruto_pct": 35.2369
+      },
+      {
+        "product_id": "263552048",
+        "nombre": "Caja Sorpresa x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 5914.0,
+        "costo_unitario_sim": 3794.8,
+        "margen_bruto_pct": 35.8336
+      },
+      {
+        "product_id": "352077386",
+        "nombre": "Caja Sorpresa Abejita chiquitita x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 558000.0,
+        "costo_unitario_sim": 357490.0,
+        "margen_bruto_pct": 35.9337
+      },
+      {
+        "product_id": "366141452",
+        "nombre": "Enterito manga larga rosa - T.6 meses",
+        "categoria": "ropa",
+        "precio_num": 18000.0,
+        "costo_unitario_sim": 11500.0,
+        "margen_bruto_pct": 36.1111
+      },
+      {
+        "product_id": "378669064",
+        "nombre": "Body básico manga larga rojo con corazón...",
+        "categoria": "ropa",
+        "precio_num": 13500.0,
+        "costo_unitario_sim": 8580.0,
+        "margen_bruto_pct": 36.4444
+      },
+      {
+        "product_id": "243248728",
+        "nombre": "Cajitas Pochoclera x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 3875.0,
+        "costo_unitario_sim": 2461.1,
+        "margen_bruto_pct": 36.4877
+      },
+      {
+        "product_id": "305763612",
+        "nombre": "Libro de cartón y goma Eva ¡A dejar el p...",
+        "categoria": "libros",
+        "precio_num": 18000.0,
+        "costo_unitario_sim": 11410.0,
+        "margen_bruto_pct": 36.6111
+      },
+      {
+        "product_id": "263547517",
+        "nombre": "Colgantes espiral x 6 unidades",
+        "categoria": "decoración",
+        "precio_num": 2572.0,
+        "costo_unitario_sim": 1625.7,
+        "margen_bruto_pct": 36.7924
+      },
+      {
+        "product_id": "307409078",
+        "nombre": "Kit Imprimible Plim Plim Oficial © Decor...",
+        "categoria": "imprimibles",
+        "precio_num": 8900.0,
+        "costo_unitario_sim": 5590.0,
+        "margen_bruto_pct": 37.191
+      },
+      {
+        "product_id": "114646061",
+        "nombre": "COMBO PARA 30 NIÑOS BÁSICO",
+        "categoria": "combos",
+        "precio_num": 86500.0,
+        "costo_unitario_sim": 54070.0,
+        "margen_bruto_pct": 37.4913
+      },
+      {
+        "product_id": "190440231",
+        "nombre": "Cajitas Pochoclera x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 3875.0,
+        "costo_unitario_sim": 2420.5,
+        "margen_bruto_pct": 37.5355
+      },
+      {
+        "product_id": "114644940",
+        "nombre": "COMBO PARA 20 NIÑOS PREMIUM",
+        "categoria": "combos",
+        "precio_num": 110100.0,
+        "costo_unitario_sim": 68740.0,
+        "margen_bruto_pct": 37.5658
+      },
+      {
+        "product_id": "307966809",
+        "nombre": "Libro ¿Qué sientes hoy?",
+        "categoria": "libros",
+        "precio_num": 38500.0,
+        "costo_unitario_sim": 23970.0,
+        "margen_bruto_pct": 37.7403
+      },
+      {
+        "product_id": "307405010",
+        "nombre": "Imantados La Orquesta. 6 personajes. Gom...",
+        "categoria": "manta",
+        "precio_num": 14000.0,
+        "costo_unitario_sim": 8630.0,
+        "margen_bruto_pct": 38.3571
+      },
+      {
+        "product_id": "372955027",
+        "nombre": "Libro Plim Plim La granja - ¡A colorear...",
+        "categoria": "libros",
+        "precio_num": 4800.0,
+        "costo_unitario_sim": 2950.0,
+        "margen_bruto_pct": 38.5417
+      },
+      {
+        "product_id": "301040926",
+        "nombre": "Caja Sorpresa x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 5914.0,
+        "costo_unitario_sim": 3624.0,
+        "margen_bruto_pct": 38.7217
+      },
+      {
+        "product_id": "233038394",
+        "nombre": "Boxer de algodón para niño Plim Plim",
+        "categoria": "ropa",
+        "precio_num": 3500.0,
+        "costo_unitario_sim": 2143.1,
+        "margen_bruto_pct": 38.7686
+      },
+      {
+        "product_id": "318386677",
+        "nombre": "Boxer de algodón para niño Plim Plim",
+        "categoria": "ropa",
+        "precio_num": 3500.0,
+        "costo_unitario_sim": 2119.8,
+        "margen_bruto_pct": 39.4343
+      },
+      {
+        "product_id": "307400989",
+        "nombre": "Juego de cartas \"Primeras palabras&...",
+        "categoria": "cartas",
+        "precio_num": 15000.0,
+        "costo_unitario_sim": 9040.0,
+        "margen_bruto_pct": 39.7333
+      },
+      {
+        "product_id": "307398744",
+        "nombre": "Imantados Jugando con Abejita. 6 persona...",
+        "categoria": "manta",
+        "precio_num": 14000.0,
+        "costo_unitario_sim": 8430.0,
+        "margen_bruto_pct": 39.7857
+      },
+      {
+        "product_id": "307412382",
+        "nombre": "Libro ¿Qué hacemos hoy? Rutinas. Tapa du...",
+        "categoria": "libros",
+        "precio_num": 32000.0,
+        "costo_unitario_sim": 19190.0,
+        "margen_bruto_pct": 40.0312
+      },
+      {
+        "product_id": "307413223",
+        "nombre": "Libro ¿Qué le pasa al cerdito enojón? Ta...",
+        "categoria": "libros",
+        "precio_num": 32000.0,
+        "costo_unitario_sim": 19170.0,
+        "margen_bruto_pct": 40.0938
+      },
+      {
+        "product_id": "233312968",
+        "nombre": "Colgantes espiral x 6 unidades",
+        "categoria": "decoración",
+        "precio_num": 2572.0,
+        "costo_unitario_sim": 1539.9,
+        "margen_bruto_pct": 40.1283
+      },
+      {
+        "product_id": "369726450",
+        "nombre": "Boxer de algodón para niño Plim Plim",
+        "categoria": "ropa",
+        "precio_num": 3500.0,
+        "costo_unitario_sim": 2063.1,
+        "margen_bruto_pct": 41.0543
+      },
+      {
+        "product_id": "233035419",
+        "nombre": "Colgantes espiral x 6 unidades",
+        "categoria": "decoración",
+        "precio_num": 2572.0,
+        "costo_unitario_sim": 1508.8,
+        "margen_bruto_pct": 41.3375
+      },
+      {
+        "product_id": "306888587",
+        "nombre": "Figuras semi articuladas Pack x2 figuras...",
+        "categoria": "juguetes",
+        "precio_num": 23000.0,
+        "costo_unitario_sim": 13460.0,
+        "margen_bruto_pct": 41.4783
+      },
+      {
+        "product_id": "366142722",
+        "nombre": "Libro Plim Plim - Cuentos clásicos para...",
+        "categoria": "libros",
+        "precio_num": 17499.0,
+        "costo_unitario_sim": 10230.0,
+        "margen_bruto_pct": 41.5395
+      },
+      {
+        "product_id": "243219732",
+        "nombre": "Boxer de algodón para niño Plim Plim",
+        "categoria": "ropa",
+        "precio_num": 3500.0,
+        "costo_unitario_sim": 2032.1,
+        "margen_bruto_pct": 41.94
+      },
+      {
+        "product_id": "364586080",
+        "nombre": "Cajitas Pochoclera x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 3875.0,
+        "costo_unitario_sim": 2242.3,
+        "margen_bruto_pct": 42.1342
+      },
+      {
+        "product_id": "306892047",
+        "nombre": "Globo premium 12\" Abejita x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 4642.0,
+        "costo_unitario_sim": 2670.0,
+        "margen_bruto_pct": 42.4817
+      },
+      {
+        "product_id": "372956833",
+        "nombre": "Libro Plim Plim Las Estaciones - ¡A colo...",
+        "categoria": "libros",
+        "precio_num": 4800.0,
+        "costo_unitario_sim": 2760.0,
+        "margen_bruto_pct": 42.5
+      },
+      {
+        "product_id": "352082453",
+        "nombre": "Caja Sorpresa x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 5914.0,
+        "costo_unitario_sim": 3394.6,
+        "margen_bruto_pct": 42.6006
+      },
+      {
+        "product_id": "305766185",
+        "nombre": "Libro de cartón y goma Eva ¡Adiós al chu...",
+        "categoria": "libros",
+        "precio_num": 18000.0,
+        "costo_unitario_sim": 10330.0,
+        "margen_bruto_pct": 42.6111
+      },
+      {
+        "product_id": "306890898",
+        "nombre": "Globo 12\" Nuevo Plim Plim x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 5109.0,
+        "costo_unitario_sim": 2930.0,
+        "margen_bruto_pct": 42.6502
+      },
+      {
+        "product_id": "114127995",
+        "nombre": "Caja Sorpresa Abejita chiquitita x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 558000.0,
+        "costo_unitario_sim": 319590.0,
+        "margen_bruto_pct": 42.7258
+      },
+      {
+        "product_id": "114125520",
+        "nombre": "Autoadhesivos x 2 unidades",
+        "categoria": "papelería",
+        "precio_num": 1385.0,
+        "costo_unitario_sim": 790.0,
+        "margen_bruto_pct": 42.9603
+      },
+      {
+        "product_id": "191246574",
+        "nombre": "Afiche ¡Feliz Cumple!",
+        "categoria": "decoración",
+        "precio_num": 1500.0,
+        "costo_unitario_sim": 850.0,
+        "margen_bruto_pct": 43.3333
+      },
+      {
+        "product_id": "366137236",
+        "nombre": "Enterito manga larga rosa - T.18 meses",
+        "categoria": "ropa",
+        "precio_num": 18000.0,
+        "costo_unitario_sim": 10170.0,
+        "margen_bruto_pct": 43.5
+      },
+      {
+        "product_id": "114134214",
+        "nombre": "Caja Sorpresa x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 5914.0,
+        "costo_unitario_sim": 3340.0,
+        "margen_bruto_pct": 43.5238
+      },
+      {
+        "product_id": "233039604",
+        "nombre": "Caja Sorpresa Abejita chiquitita x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 558000.0,
+        "costo_unitario_sim": 314940.0,
+        "margen_bruto_pct": 43.5591
+      },
+      {
+        "product_id": "232997877",
+        "nombre": "Cajitas Pochoclera x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 3875.0,
+        "costo_unitario_sim": 2181.6,
+        "margen_bruto_pct": 43.7006
+      },
+      {
+        "product_id": "307412847",
+        "nombre": "Juego de cartas \"Primeras palabras&...",
+        "categoria": "cartas",
+        "precio_num": 15000.0,
+        "costo_unitario_sim": 8440.0,
+        "margen_bruto_pct": 43.7333
+      },
+      {
+        "product_id": "114126909",
+        "nombre": "Cajitas Pochoclera x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 3875.0,
+        "costo_unitario_sim": 2180.0,
+        "margen_bruto_pct": 43.7419
+      },
+      {
+        "product_id": "188115549",
+        "nombre": "Boxer de algodón para niño Plim Plim",
+        "categoria": "ropa",
+        "precio_num": 3500.0,
+        "costo_unitario_sim": 1960.0,
+        "margen_bruto_pct": 44.0
+      },
+      {
+        "product_id": "114647595",
+        "nombre": "COMBO PARA 30 NIÑOS PREMIUM",
+        "categoria": "combos",
+        "precio_num": 160000.0,
+        "costo_unitario_sim": 89320.0,
+        "margen_bruto_pct": 44.175
+      },
+      {
+        "product_id": "233312022",
+        "nombre": "Cajitas Pochoclera x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 3875.0,
+        "costo_unitario_sim": 2161.4,
+        "margen_bruto_pct": 44.2219
+      },
+      {
+        "product_id": "375498800",
+        "nombre": "Boxer de algodón para niño Plim Plim",
+        "categoria": "ropa",
+        "precio_num": 3500.0,
+        "costo_unitario_sim": 1938.9,
+        "margen_bruto_pct": 44.6029
+      },
+      {
+        "product_id": "306878247",
+        "nombre": "Libro Hábitos positivos. Para crecer",
+        "categoria": "libros",
+        "precio_num": 14499.0,
+        "costo_unitario_sim": 8030.0,
+        "margen_bruto_pct": 44.6169
+      },
+      {
+        "product_id": "366149646",
+        "nombre": "Cajitas Pochoclera x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 3875.0,
+        "costo_unitario_sim": 2142.6,
+        "margen_bruto_pct": 44.7071
+      },
+      {
+        "product_id": "190442301",
+        "nombre": "Caja Sorpresa Abejita chiquitita x 6 unidades",
+        "categoria": "cotillón",
+        "precio_num": 558000.0,
+        "costo_unitario_sim": 307800.0,
+        "margen_bruto_pct": 44.8387
+      }
     ]
+  },
+  "desempeño_categorias": [
+    {
+      "categoria": "accesorios",
+      "ingresos_netos": 35812.0,
+      "unidades_vendidas": 14,
+      "margen_bruto_categoria": null,
+      "gmroi": null
+    },
+    {
+      "categoria": "cartas",
+      "ingresos_netos": 612000.0,
+      "unidades_vendidas": 41,
+      "margen_bruto_categoria": null,
+      "gmroi": null
+    },
+    {
+      "categoria": "combos",
+      "ingresos_netos": 72123595.0,
+      "unidades_vendidas": 575,
+      "margen_bruto_categoria": null,
+      "gmroi": null
+    },
+    {
+      "categoria": "cotillón",
+      "ingresos_netos": 49843091.6,
+      "unidades_vendidas": 536,
+      "margen_bruto_categoria": null,
+      "gmroi": null
+    },
+    {
+      "categoria": "decoración",
+      "ingresos_netos": 622732.6,
+      "unidades_vendidas": 260,
+      "margen_bruto_categoria": null,
+      "gmroi": null
+    },
+    {
+      "categoria": "imprimibles",
+      "ingresos_netos": 132610.0,
+      "unidades_vendidas": 15,
+      "margen_bruto_categoria": 48760.0,
+      "gmroi": 0.218068
+    },
+    {
+      "categoria": "juguetes",
+      "ingresos_netos": 1185800.0,
+      "unidades_vendidas": 46,
+      "margen_bruto_categoria": 568790.0,
+      "gmroi": 0.199213
+    },
+    {
+      "categoria": "libros",
+      "ingresos_netos": 5273467.2,
+      "unidades_vendidas": 313,
+      "margen_bruto_categoria": null,
+      "gmroi": null
+    },
+    {
+      "categoria": "manta",
+      "ingresos_netos": 419300.0,
+      "unidades_vendidas": 30,
+      "margen_bruto_categoria": 182400.0,
+      "gmroi": 0.178276
+    },
+    {
+      "categoria": "papelería",
+      "ingresos_netos": 19390.0,
+      "unidades_vendidas": 14,
+      "margen_bruto_categoria": 8330.0,
+      "gmroi": 0.251055
+    },
+    {
+      "categoria": "ropa",
+      "ingresos_netos": 4212175.0,
+      "unidades_vendidas": 404,
+      "margen_bruto_categoria": null,
+      "gmroi": null
+    }
+  ],
+  "diagnostico_ventas": {
+    "categoria_lider_facturacion": "combos",
+    "categoria_baja_facturacion": "papelería"
+  },
+  "estacionalidad_trimestral": [
+    {
+      "trimestre": "2026Q4",
+      "categoria": "accesorios",
+      "fact_neta_ars": 35812.0
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "cartas",
+      "fact_neta_ars": 612000.0
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "combos",
+      "fact_neta_ars": 72123595.0
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "cotillón",
+      "fact_neta_ars": 49843091.6
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "decoración",
+      "fact_neta_ars": 622732.6
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "imprimibles",
+      "fact_neta_ars": 132610.0
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "juguetes",
+      "fact_neta_ars": 1185800.0
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "libros",
+      "fact_neta_ars": 5273467.2
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "manta",
+      "fact_neta_ars": 419300.0
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "papelería",
+      "fact_neta_ars": 19390.0
+    },
+    {
+      "trimestre": "2026Q4",
+      "categoria": "ropa",
+      "fact_neta_ars": 4212175.0
+    }
+  ]
 }

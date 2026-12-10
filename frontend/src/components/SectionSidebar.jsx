@@ -3,81 +3,102 @@ import { SECTIONS } from '../config/sections'
 
 const LOGO_CANDIDATES = ['/logo.png', '/logo.jpg', '/logo.jpeg', '/logo.webp', '/logo.svg']
 
-function SidebarLogo() {
+function SidebarLogo({ collapsed }) {
   const [logoIndex, setLogoIndex] = useState(0)
   const failed = logoIndex >= LOGO_CANDIDATES.length
 
   return (
-    <div className="flex justify-center border-b border-blue-100 px-3 py-3">
-      <div className="flex h-28 w-28 items-center justify-center overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-sm">
+    <div className={`flex items-center gap-2.5 border-b border-[var(--border)] px-3 py-3 ${collapsed ? 'lg:justify-center' : ''}`}>
+      <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface-soft)]">
         {!failed ? (
           <img src={LOGO_CANDIDATES[logoIndex]} alt="Plim Plim" className="h-full w-full object-contain p-1" onError={() => setLogoIndex((current) => current + 1)} />
         ) : (
-          <div className="relative flex h-full w-full items-center justify-center bg-gradient-to-br from-plim-blue to-[#0059a8] text-lg font-black tracking-tighter text-white">
+          <div className="relative flex h-full w-full items-center justify-center bg-gradient-to-br from-[var(--accent)] to-[var(--accent-strong)] text-sm font-black tracking-tighter text-white">
             PP
-            <span className="absolute right-2 top-2 h-2 w-2 rounded-full bg-plim-yellow" />
-            <span className="absolute bottom-2 left-2 h-1.5 w-1.5 rounded-full bg-plim-red" />
-            <span className="absolute bottom-2.5 right-2 h-1.5 w-1.5 rounded-full bg-plim-green" />
+            <span className="absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-[var(--gold)]" />
+            <span className="absolute bottom-1.5 left-1.5 h-1 w-1 rounded-full bg-[var(--pink)]" />
           </div>
         )}
+      </div>
+      <div className={`min-w-0 ${collapsed ? 'lg:hidden' : ''}`}>
+        <p className="truncate text-sm font-black tracking-tight text-strong">Plim Plim</p>
+        <p className="truncate text-[0.70rem] font-bold uppercase tracking-[0.12em] text-faint">Retail Intelligence</p>
       </div>
     </div>
   )
 }
 
-export function SectionSidebar({ activeSection, onSelect, open, onClose }) {
-  const [sectionsOpen, setSectionsOpen] = useState(true)
-
+export function SectionSidebar({ activeSection, onSelect, open, onClose, collapsed, onToggleCollapse }) {
   return (
     <>
       <button
         type="button"
-        aria-label="Cerrar menú de secciones"
+        aria-label="Cerrar menú de navegación"
         onClick={onClose}
-        className={`fixed inset-0 z-40 bg-slate-900/35 backdrop-blur-sm transition lg:hidden ${open ? 'pointer-events-auto opacity-100' : 'pointer-events-none opacity-0'}`}
+        className={`fixed inset-0 z-40 bg-black/45 backdrop-blur-sm transition lg:hidden ${open ? 'pointer-events-auto opacity-100' : 'pointer-events-none opacity-0'}`}
       />
-      <aside className={`fixed inset-y-0 left-0 z-50 flex w-72 max-w-[85vw] flex-col border-r border-blue-100 bg-white shadow-2xl transition-transform duration-300 lg:static lg:z-auto lg:w-64 lg:max-w-none lg:translate-x-0 lg:shadow-none ${open ? 'translate-x-0' : '-translate-x-full'}`}>
-        <SidebarLogo />
-        <div className="mx-3 mt-4 flex items-center justify-between border-b border-blue-100 pb-3 pt-3">
+      <aside
+        className={`fixed inset-y-0 left-0 z-50 flex w-72 max-w-[85vw] flex-col border-r border-[var(--border)] bg-[var(--surface-raised)] shadow-2xl backdrop-blur-xl transition-[transform,width] duration-300 lg:relative lg:z-auto lg:max-w-none lg:translate-x-0 lg:shadow-none ${open ? 'translate-x-0' : '-translate-x-full'} ${collapsed ? 'lg:w-[76px]' : 'lg:w-[264px]'}`}
+      >
+        <button
+          type="button"
+          onClick={onToggleCollapse}
+          title={collapsed ? 'Expandir navegación' : 'Colapsar navegación'}
+          aria-label={collapsed ? 'Expandir navegación' : 'Colapsar navegación'}
+          className="absolute -right-3.5 top-1/2 z-10 hidden h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full border border-[var(--border-strong)] bg-[var(--surface-raised)] text-[var(--text-muted)] shadow-md transition hover:border-[var(--accent-border)] hover:text-[var(--accent)] lg:flex"
+        >
+          <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            {collapsed ? <path d="m9 6 6 6-6 6" /> : <path d="m15 6-6 6 6 6" />}
+          </svg>
+        </button>
+
+        <SidebarLogo collapsed={collapsed} />
+
+        <div className={`flex items-center justify-between px-3 pb-1 pt-3 ${collapsed ? 'lg:hidden' : ''}`}>
           <div>
-            <p className="text-xs font-black uppercase tracking-[0.18em] text-plim-blue">Secciones</p>
-            <p className="text-sm font-semibold text-slate-400">{SECTIONS.length} vistas del tablero</p>
+            <p className="text-[0.66rem] font-black uppercase tracking-[0.18em] accent-text">Secciones</p>
+            <p className="text-[0.74rem] font-semibold text-faint">{SECTIONS.length} vistas del tablero</p>
           </div>
-          <div className="flex items-center gap-1">
-            <button type="button" onClick={() => setSectionsOpen((current) => !current)} title="Secciones" aria-label="Secciones" aria-expanded={sectionsOpen} className="rounded-lg p-1.5 text-slate-400 transition hover:bg-blue-50 hover:text-plim-blue">
-              <svg viewBox="0 0 24 24" className={`h-4 w-4 transition-transform ${sectionsOpen ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <button type="button" onClick={onClose} aria-label="Cerrar secciones" className="rounded-lg p-1.5 text-slate-400 transition hover:bg-blue-50 hover:text-plim-blue lg:hidden">
-              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
-            </button>
-          </div>
+          <button type="button" onClick={onClose} aria-label="Cerrar navegación" className="icon-btn !h-7 !w-7 lg:hidden">
+            <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+          </button>
         </div>
 
-        {sectionsOpen ? (
-        <nav className="flex-1 space-y-1.5 overflow-y-auto p-3">
+        <nav className={`min-h-0 flex-1 space-y-1 overflow-y-auto p-2.5 ${collapsed ? 'lg:px-1.5' : ''}`}>
           {SECTIONS.map((section, index) => {
             const active = index === activeSection
-            const darkText = section.accent === '#FFD200'
             return (
               <button
                 key={section.id}
                 type="button"
                 onClick={() => onSelect(index)}
                 aria-current={active ? 'page' : undefined}
-                className={`flex w-full items-center gap-2.5 rounded-xl border px-2.5 py-2 text-left transition ${active ? 'text-white shadow-sm' : 'border-transparent text-slate-600 hover:bg-blue-50 hover:text-plim-blue'}`}
-                style={active ? { backgroundColor: section.accent, borderColor: section.accent, color: darkText ? '#0f172a' : '#ffffff' } : undefined}
+                title={section.title}
+                className={`nav-item ${collapsed ? 'lg:justify-center lg:px-0' : ''}`}
+                style={active ? {
+                  background: `${section.accent}1c`,
+                  borderColor: `${section.accent}55`,
+                  boxShadow: `inset 2px 0 0 ${section.accent}`,
+                  color: 'var(--text-strong)',
+                } : undefined}
               >
-                <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-black ${active ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'}`}>{section.code}</span>
-                <span className="min-w-0 text-sm font-bold leading-tight">{section.title}</span>
+                <span
+                  className="nav-code"
+                  style={active ? { background: `${section.accent}26`, borderColor: `${section.accent}66`, color: section.accent } : undefined}
+                >
+                  {section.code}
+                </span>
+                <span className={`line-clamp-2 min-w-0 flex-1 text-[0.84rem] font-bold leading-[1.15] ${collapsed ? 'lg:hidden' : ''}`}>{section.title}</span>
+                {active ? <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${collapsed ? 'lg:hidden' : ''}`} style={{ backgroundColor: section.accent }} /> : null}
               </button>
             )
           })}
         </nav>
-        ) : null}
 
-        <div className="border-t border-blue-100 p-3">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-400">Contenedores listos para API / Plotly</p>
-          <p className="mt-1 text-xs font-bold uppercase tracking-[0.12em] text-amber-500">Datos ficticios de demostración</p>
+        <div className={`border-t border-[var(--border)] p-3 ${collapsed ? 'lg:px-2 lg:text-center' : ''}`}>
+          <p className={`text-[0.66rem] font-black uppercase tracking-[0.14em] text-muted ${collapsed ? 'lg:hidden' : ''}`}>Plim Plim · Retail Intelligence</p>
+          <p className={`mt-0.5 text-[0.66rem] font-semibold uppercase tracking-[0.1em] text-faint ${collapsed ? 'lg:hidden' : ''}`}>Panel de control</p>
+          <span className={`hidden text-[0.68rem] font-black tracking-tight text-faint ${collapsed ? 'lg:inline' : ''}`}>PP</span>
         </div>
       </aside>
     </>

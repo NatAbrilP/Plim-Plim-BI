@@ -4,12 +4,12 @@ export const SECTIONS = [
     code: 'RE',
     title: 'Resumen Ejecutivo',
     subtitle: 'KPIs principales, cumplimiento y evolución general del negocio.',
-    accent: '#0072CE',
+    accent: '#0284c7',
     showStarProduct: true,
     kpis: ['Facturación neta', 'Margen bruto', 'Cumplimiento de meta', 'Promos bloqueadas'],
     charts: [
       { id: 'resumen-evolucion', title: 'Evolución de facturación' },
-      { id: 'resumen-cumplimiento', title: 'Cumplimiento por escenario' },
+      { id: 'resumen-categorias', title: 'Ranking de categorías' },
     ],
   },
   {
@@ -17,23 +17,23 @@ export const SECTIONS = [
     code: 'IL',
     title: 'Inventario y Logística',
     subtitle: 'Stock, movimientos, quiebres y cobertura por ubicación.',
-    accent: '#6CB33F',
+    accent: '#15803d',
     kpis: ['Stock final', 'Movimientos', 'Quiebres de stock', 'Cobertura'],
     charts: [
-      { id: 'inventario-stock', title: 'Stock por ubicación' },
-      { id: 'inventario-rotacion', title: 'Rotación y reposición' },
+      { id: 'inventario-stock', title: 'Stock y rotación por categoría' },
+      { id: 'inventario-gmroi', title: 'GMROI por categoría con costo' },
     ],
   },
   {
     id: 'eventos-ventas',
     code: 'EV',
     title: 'Eventos y Ventas',
-    subtitle: 'Rendimiento de los 5 escenarios, tickets y ventas por evento.',
-    accent: '#E61C24',
+    subtitle: 'Rendimiento de los 6 escenarios, tickets y ventas por evento.',
+    accent: '#dc2626',
     kpis: ['Eventos activos', 'Tickets emitidos', 'Ticket promedio', 'Unidades vendidas'],
     charts: [
       { id: 'eventos-ventas', title: 'Ventas por evento' },
-      { id: 'eventos-escenarios', title: 'Comparativa de escenarios' },
+      { id: 'eventos-canal', title: 'Evolución temporal por canal' },
     ],
   },
   {
@@ -41,11 +41,11 @@ export const SECTIONS = [
     code: 'PD',
     title: 'Público y Demografía',
     subtitle: 'Afluencia y distribución por tramos de edad expresados en años.',
-    accent: '#FFD200',
+    accent: '#ca8a04',
     kpis: ['Afluencia estimada', 'Tramo 0-2 años', 'Tramos etarios activos', 'Conversión'],
     charts: [
-      { id: 'demografia-edad', title: 'Mix por rango de edad' },
-      { id: 'demografia-afluencia', title: 'Afluencia por evento' },
+      { id: 'demografia-edad', title: 'Participación por edad' },
+      { id: 'demografia-evento', title: 'Concentración por evento' },
     ],
   },
   {
@@ -53,12 +53,11 @@ export const SECTIONS = [
     code: 'PR',
     title: 'Productos y Rentabilidad',
     subtitle: 'Productos destacados, márgenes, costos faltantes y rentabilidad.',
-    accent: '#0072CE',
+    accent: '#db2777',
     showStarProduct: true,
     kpis: ['Productos activos', 'Margen promedio', 'Productos sin costo', 'Top productos'],
     charts: [
-      { id: 'productos-top', title: 'Top productos por facturación' },
-      { id: 'productos-margen', title: 'Margen por producto' },
+      { id: 'productos-margen', title: 'Margen por categoría (umbral 45%)' },
     ],
   },
   {
@@ -66,11 +65,11 @@ export const SECTIONS = [
     code: 'RA',
     title: 'Recomendaciones y Alertas Inteligentes',
     subtitle: 'Promos bloqueadas por falta de costo o margen bajo, y acciones sugeridas.',
-    accent: '#E61C24',
+    accent: '#dc2626',
     kpis: ['Margen bajo (<45%)', 'Reposición sugerida'],
     charts: [
-      { id: 'alertas-tipo', title: 'Alertas por tipo' },
-      { id: 'alertas-recomendaciones', title: 'Recomendaciones priorizadas' },
+      { id: 'alertas-margen', title: 'Alertas de margen por producto' },
+      { id: 'alertas-postits', title: 'Post-its de Mei lIA' },
     ],
     insights: [
       {
@@ -124,6 +123,7 @@ export const SECTIONS = [
 ]
 
 export const FILTER_DEFINITIONS = [
+  { key: 'fecha', label: 'Fecha', allLabel: 'Todas las fechas' },
   { key: 'edad', label: 'Edad', allLabel: 'Todas las edades' },
   { key: 'pais', label: 'País', allLabel: 'Todos los países' },
   { key: 'evento', label: 'Evento', allLabel: 'Todos los eventos' },

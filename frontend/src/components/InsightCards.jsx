@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { getStarProduct } from '../lib/starProduct'
 import { formatShortDate } from '../lib/format'
 
-function LiaAvatar({ className = 'h-11 w-11' }) {
+export function LiaAvatar({ className = 'h-11 w-11' }) {
   const [failed, setFailed] = useState(false)
 
   return (

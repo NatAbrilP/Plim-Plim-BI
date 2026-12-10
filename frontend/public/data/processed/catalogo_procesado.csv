@@ -1,0 +1,208 @@
+product_id,nombre,precio_num,costo_unitario_sim,stock_minimo_sim,rango_etario_objetivo,sin_costo_flag,categoria,edad_maxima_anos,margen_bruto_ars,margen_bruto_pct,alerta_margen
+191246087,Afiche Bienvenidos + afiche firmas de in...,1000.00,430.00,35,96-143m,False,decoración,11.92,570.00,57.0000,False
+114133958,Afiche FELICIDADES,2925.00,1360.00,35,12-35m,False,decoración,2.92,1565.00,53.5043,False
+191247010,Afiche Plim Plim,500.00,200.63,10,12-35m,False,decoración,2.92,299.37,59.8740,False
+191246574,Afiche ¡Feliz Cumple!,1500.00,850.00,100,0-11m,False,decoración,0.92,650.00,43.3333,True
+114125129,Antifaz Máscara x 10 unidades,3062.00,,35,60-95m,True,cotillón,7.92,,,False
+114125520,Autoadhesivos x 2 unidades,1385.00,790.00,35,96-143m,False,papelería,11.92,595.00,42.9603,True
+351218817,Banderín Abejita Chiquitita,3174.00,1620.00,100,96-143m,False,decoración,11.92,1554.00,48.9603,False
+114126088,Banderín Feliz Cumpleaños,3174.00,1280.00,10,36-59m,False,decoración,4.92,1894.00,59.6723,False
+233049150,Body básico manga larga rojo con corazón...,13500.00,5720.00,35,96-143m,False,ropa,11.92,7780.00,57.6296,False
+114126383,Bolsa de Papel con Cierre x 8 unidades,6370.00,3360.00,35,96-143m,False,cotillón,11.92,3010.00,47.2527,False
+114126663,Bolsitas sorpresa de plástico x 10 unid...,1658.00,760.00,50,96-143m,False,cotillón,11.92,898.00,54.1616,False
+188122865,Bombacha de algodón niña Plim Plim,4000.00,,35,60-95m,True,ropa,7.92,,,False
+188115549,Boxer de algodón para niño Plim Plim,3500.00,1960.00,100,60-95m,False,ropa,7.92,1540.00,44.0000,True
+351302300,Caja Sorpresa Abejita chiquitita x 6 uni...,5580.00,2340.00,20,60-95m,False,cotillón,7.92,3240.00,58.0645,False
+114134214,Caja Sorpresa x 6 unidades,5914.00,3340.00,100,60-95m,False,cotillón,7.92,2574.00,43.5238,True
+114126909,Cajitas Pochoclera x 6 unidades,3875.00,2180.00,50,12-35m,False,cotillón,2.92,1695.00,43.7419,True
+114127598,Colgantes espiral x 6 unidades,2572.00,1140.00,10,36-59m,False,decoración,4.92,1432.00,55.6765,False
+114137250,COMBO PARA 20 NIÑOS BÁSICO,58100.00,24590.00,100,96-143m,False,combos,11.92,33510.00,57.6764,False
+114644940,COMBO PARA 20 NIÑOS PREMIUM,110100.00,68740.00,100,60-95m,False,combos,7.92,41360.00,37.5658,True
+114646061,COMBO PARA 30 NIÑOS BÁSICO,86500.00,54070.00,10,0-11m,False,combos,0.92,32430.00,37.4913,True
+114647595,COMBO PARA 30 NIÑOS PREMIUM,160000.00,89320.00,100,0-11m,False,combos,0.92,70680.00,44.1750,True
+114648298,COMBO PARA 40 NIÑOS BÁSICO,117500.00,56960.00,10,36-59m,False,combos,4.92,60540.00,51.5234,False
+114648986,COMBO PARA 40 NIÑOS PREMIUM,226500.00,110370.00,50,36-59m,False,combos,4.92,116130.00,51.2715,False
+233311203,Enterito manga larga celeste - T.6 meses,18000.00,,20,12-35m,True,ropa,2.92,,,False
+233055039,Boxer de algodón para niño Plim Plim,3500.00,1721.80,35,36-59m,False,ropa,4.92,1778.20,50.8057,False
+233059236,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,260200.00,35,0-11m,False,cotillón,0.92,297800.00,53.3692,False
+251630102,Caja Sorpresa x 6 unidades,5914.00,2912.90,10,96-143m,False,cotillón,11.92,3001.10,50.7457,False
+233312022,Cajitas Pochoclera x 6 unidades,3875.00,2161.40,35,12-35m,False,cotillón,2.92,1713.60,44.2219,True
+233312968,Colgantes espiral x 6 unidades,2572.00,1539.90,35,60-95m,False,decoración,7.92,1032.10,40.1283,True
+233304502,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,100,12-35m,True,combos,2.92,,,False
+233309483,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,20,60-95m,True,combos,7.92,,,False
+233302096,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,50,60-95m,True,combos,7.92,,,False
+282129699,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,100,60-95m,True,combos,7.92,,,False
+233315226,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,10,96-143m,True,combos,11.92,,,False
+336375838,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,20,96-143m,True,combos,11.92,,,False
+336368342,Enterito manga larga celeste - T.6 meses,18000.00,,35,12-35m,True,ropa,2.92,,,False
+336370120,Boxer de algodón para niño Plim Plim,3500.00,,10,12-35m,True,ropa,2.92,,,False
+114127995,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,319590.00,35,36-59m,False,cotillón,4.92,238410.00,42.7258,True
+352082453,Caja Sorpresa x 6 unidades,5914.00,3394.60,20,60-95m,False,cotillón,7.92,2519.40,42.6006,True
+114130541,Cajitas Pochoclera x 6 unidades,3875.00,1924.60,35,36-59m,False,cotillón,4.92,1950.40,50.3329,False
+376046120,Colgantes espiral x 6 unidades,2572.00,,20,96-143m,True,decoración,11.92,,,False
+376045159,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,20,12-35m,True,combos,2.92,,,False
+376045330,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,10,60-95m,True,combos,7.92,,,False
+114130890,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,35,96-143m,True,combos,11.92,,,False
+323620930,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,50,96-143m,True,combos,11.92,,,False
+323619041,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,10,96-143m,True,combos,11.92,,,False
+323616034,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,50,60-95m,True,combos,7.92,,,False
+323624355,Enterito manga larga celeste - T.6 meses,18000.00,,10,36-59m,True,ropa,4.92,,,False
+211243873,Boxer de algodón para niño Plim Plim,3500.00,1880.10,50,0-11m,False,ropa,0.92,1619.90,46.2829,False
+263543603,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,225360.00,50,12-35m,False,cotillón,2.92,332640.00,59.6129,False
+263552048,Caja Sorpresa x 6 unidades,5914.00,3794.80,10,60-95m,False,cotillón,7.92,2119.20,35.8336,True
+364586080,Cajitas Pochoclera x 6 unidades,3875.00,2242.30,10,0-11m,False,cotillón,0.92,1632.70,42.1342,True
+263547517,Colgantes espiral x 6 unidades,2572.00,1625.70,20,0-11m,False,decoración,0.92,946.30,36.7924,True
+358479517,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,100,60-95m,True,combos,7.92,,,False
+358478779,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,10,12-35m,True,combos,2.92,,,False
+358481409,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,10,0-11m,True,combos,0.92,,,False
+181469648,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,20,60-95m,True,combos,7.92,,,False
+218478701,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,10,60-95m,True,combos,7.92,,,False
+189252846,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,10,0-11m,True,combos,0.92,,,False
+318394808,Enterito manga larga celeste - T.6 meses,18000.00,,50,60-95m,True,ropa,7.92,,,False
+318386677,Boxer de algodón para niño Plim Plim,3500.00,2119.80,50,36-59m,False,ropa,4.92,1380.20,39.4343,True
+318392716,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,273450.00,35,0-11m,False,cotillón,0.92,284550.00,50.9946,False
+318386389,Caja Sorpresa x 6 unidades,5914.00,2420.80,20,96-143m,False,cotillón,11.92,3493.20,59.0666,False
+181474905,Cajitas Pochoclera x 6 unidades,3875.00,,20,36-59m,True,cotillón,4.92,,,False
+263550553,Colgantes espiral x 6 unidades,2572.00,1304.10,35,60-95m,False,decoración,7.92,1267.90,49.2963,False
+181459371,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,20,12-35m,True,combos,2.92,,,False
+209469424,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,20,60-95m,True,combos,7.92,,,False
+181473435,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,10,60-95m,True,combos,7.92,,,False
+244182963,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,100,96-143m,True,combos,11.92,,,False
+362162436,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,10,0-11m,True,combos,0.92,,,False
+246917399,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,50,12-35m,True,combos,2.92,,,False
+377140384,Enterito manga larga celeste - T.6 meses,18000.00,,100,0-11m,True,ropa,0.92,,,False
+377138445,Boxer de algodón para niño Plim Plim,3500.00,1423.20,35,0-11m,False,ropa,0.92,2076.80,59.3371,False
+301058747,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,267410.00,50,0-11m,False,cotillón,0.92,290590.00,52.0771,False
+301040926,Caja Sorpresa x 6 unidades,5914.00,3624.00,10,96-143m,False,cotillón,11.92,2290.00,38.7217,True
+232997877,Cajitas Pochoclera x 6 unidades,3875.00,2181.60,10,12-35m,False,cotillón,2.92,1693.40,43.7006,True
+114131531,Colgantes espiral x 6 unidades,2572.00,1117.20,100,60-95m,False,decoración,7.92,1454.80,56.5630,False
+241924787,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,50,12-35m,True,combos,2.92,,,False
+114132073,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,20,36-59m,True,combos,4.92,,,False
+114132345,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,100,96-143m,True,combos,11.92,,,False
+312825781,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,100,12-35m,True,combos,2.92,,,False
+312826569,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,50,12-35m,True,combos,2.92,,,False
+312829076,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,100,60-95m,True,combos,7.92,,,False
+371295017,Enterito manga larga celeste - T.6 meses,18000.00,,50,36-59m,True,ropa,4.92,,,False
+243219732,Boxer de algodón para niño Plim Plim,3500.00,2032.10,10,12-35m,False,ropa,2.92,1467.90,41.9400,True
+243233650,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,226590.00,20,60-95m,False,cotillón,7.92,331410.00,59.3925,False
+355569548,Caja Sorpresa x 6 unidades,5914.00,2970.20,50,36-59m,False,cotillón,4.92,2943.80,49.7768,False
+243248728,Cajitas Pochoclera x 6 unidades,3875.00,2461.10,10,96-143m,False,cotillón,11.92,1413.90,36.4877,True
+243247078,Colgantes espiral x 6 unidades,2572.00,1142.70,10,0-11m,False,decoración,0.92,1429.30,55.5715,False
+374431724,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,50,60-95m,True,combos,7.92,,,False
+243244373,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,50,60-95m,True,combos,7.92,,,False
+243227699,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,10,12-35m,True,combos,2.92,,,False
+243055778,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,20,60-95m,True,combos,7.92,,,False
+369727157,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,20,0-11m,True,combos,0.92,,,False
+369724676,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,35,0-11m,True,combos,0.92,,,False
+369723533,Enterito manga larga celeste - T.6 meses,18000.00,,100,36-59m,True,ropa,4.92,,,False
+369726450,Boxer de algodón para niño Plim Plim,3500.00,2063.10,10,96-143m,False,ropa,11.92,1436.90,41.0543,True
+190442301,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,307800.00,10,96-143m,False,cotillón,11.92,250200.00,44.8387,True
+190444444,Caja Sorpresa x 6 unidades,5914.00,2379.20,10,36-59m,False,cotillón,4.92,3534.80,59.7700,False
+190440231,Cajitas Pochoclera x 6 unidades,3875.00,2420.50,20,36-59m,False,cotillón,4.92,1454.50,37.5355,True
+234617422,Colgantes espiral x 6 unidades,2572.00,,100,12-35m,True,decoración,2.92,,,False
+114132550,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,20,12-35m,True,combos,2.92,,,False
+114132714,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,35,60-95m,True,combos,7.92,,,False
+352079906,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,100,60-95m,True,combos,7.92,,,False
+114134398,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,100,96-143m,True,combos,11.92,,,False
+283824832,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,20,96-143m,True,combos,11.92,,,False
+283825625,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,50,0-11m,True,combos,0.92,,,False
+283826596,Enterito manga larga celeste - T.6 meses,18000.00,,20,96-143m,True,ropa,11.92,,,False
+233038394,Boxer de algodón para niño Plim Plim,3500.00,2143.10,100,60-95m,False,ropa,7.92,1356.90,38.7686,True
+233039604,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,314940.00,20,60-95m,False,cotillón,7.92,243060.00,43.5591,True
+233040538,Caja Sorpresa x 6 unidades,5914.00,3205.80,35,60-95m,False,cotillón,7.92,2708.20,45.7930,False
+233033504,Cajitas Pochoclera x 6 unidades,3875.00,,20,96-143m,True,cotillón,11.92,,,False
+233035419,Colgantes espiral x 6 unidades,2572.00,1508.80,50,12-35m,False,decoración,2.92,1063.20,41.3375,True
+233036431,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,20,60-95m,True,combos,7.92,,,False
+233014869,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,35,12-35m,True,combos,2.92,,,False
+233017408,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,100,0-11m,True,combos,0.92,,,False
+233019454,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,50,12-35m,True,combos,2.92,,,False
+375499543,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,100,0-11m,True,combos,0.92,,,False
+375496183,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,35,60-95m,True,combos,7.92,,,False
+375496771,Enterito manga larga celeste - T.6 meses,18000.00,,100,12-35m,True,ropa,2.92,,,False
+375498800,Boxer de algodón para niño Plim Plim,3500.00,1938.90,100,36-59m,False,ropa,4.92,1561.10,44.6029,True
+375972094,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,,20,0-11m,True,cotillón,0.92,,,False
+375972904,Caja Sorpresa x 6 unidades,5914.00,3109.50,50,36-59m,False,cotillón,4.92,2804.50,47.4214,False
+375970006,Cajitas Pochoclera x 6 unidades,3875.00,1593.90,35,96-143m,False,cotillón,11.92,2281.10,58.8671,False
+375971190,Colgantes espiral x 6 unidades,2572.00,1269.70,35,0-11m,False,decoración,0.92,1302.30,50.6337,False
+375974214,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,10,0-11m,True,combos,0.92,,,False
+375975895,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,100,12-35m,True,combos,2.92,,,False
+377743438,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,10,60-95m,True,combos,7.92,,,False
+377741364,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,10,36-59m,True,combos,4.92,,,False
+377742577,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,10,96-143m,True,combos,11.92,,,False
+377741839,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,10,12-35m,True,combos,2.92,,,False
+377744186,Enterito manga larga celeste - T.6 meses,18000.00,,10,12-35m,True,ropa,2.92,,,False
+377744672,Boxer de algodón para niño Plim Plim,3500.00,1877.40,20,60-95m,False,ropa,7.92,1622.60,46.3600,False
+352077386,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,357490.00,20,60-95m,False,cotillón,7.92,200510.00,35.9337,True
+114134542,Caja Sorpresa x 6 unidades,5914.00,3186.50,20,0-11m,False,cotillón,0.92,2727.50,46.1194,False
+114134721,Cajitas Pochoclera x 6 unidades,3875.00,2063.10,50,60-95m,False,cotillón,7.92,1811.90,46.7587,False
+349927971,Colgantes espiral x 6 unidades,2572.00,1202.90,20,0-11m,False,decoración,0.92,1369.10,53.2309,False
+324938523,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,20,96-143m,True,combos,11.92,,,False
+324938773,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,100,60-95m,True,combos,7.92,,,False
+324953473,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,100,36-59m,True,combos,4.92,,,False
+324955236,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,35,60-95m,True,combos,7.92,,,False
+324940293,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,35,96-143m,True,combos,11.92,,,False
+324949195,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,50,36-59m,True,combos,4.92,,,False
+352075452,Enterito manga larga celeste - T.6 meses,18000.00,,50,60-95m,True,ropa,7.92,,,False
+114134874,Boxer de algodón para niño Plim Plim,3500.00,1611.60,20,12-35m,False,ropa,2.92,1888.40,53.9543,False
+322799976,Caja Sorpresa Abejita chiquitita x 6 unidades,558000.00,296050.00,10,96-143m,False,cotillón,11.92,261950.00,46.9444,False
+366146915,Caja Sorpresa x 6 unidades,5914.00,3185.20,50,96-143m,False,cotillón,11.92,2728.80,46.1414,False
+366149646,Cajitas Pochoclera x 6 unidades,3875.00,2142.60,50,0-11m,False,cotillón,0.92,1732.40,44.7071,True
+366150447,Colgantes espiral x 6 unidades,2572.00,1298.60,20,36-59m,False,decoración,4.92,1273.40,49.5101,False
+378680338,COMBO PARA 20 NIÑOS BÁSICO,58100.00,,10,0-11m,True,combos,0.92,,,False
+378680916,COMBO PARA 20 NIÑOS PREMIUM,110100.00,,50,60-95m,True,combos,7.92,,,False
+378681583,COMBO PARA 30 NIÑOS BÁSICO,86500.00,,35,36-59m,True,combos,4.92,,,False
+378681919,COMBO PARA 30 NIÑOS PREMIUM,160000.00,,50,96-143m,True,combos,11.92,,,False
+378675556,COMBO PARA 40 NIÑOS BÁSICO,117500.00,,35,96-143m,True,combos,11.92,,,False
+378674527,COMBO PARA 40 NIÑOS PREMIUM,226500.00,,35,0-11m,True,combos,0.92,,,False
+378671584,Enterito manga larga celeste - T.6 meses,18000.00,,35,36-59m,True,ropa,4.92,,,False
+378669064,Body básico manga larga rojo con corazón...,13500.00,8580.00,100,36-59m,False,ropa,4.92,4920.00,36.4444,True
+378677179,Body básico manga larga rojo con corazón...,13500.00,6060.00,35,60-95m,False,ropa,7.92,7440.00,55.1111,False
+378677847,Encastrables Plim Plim de goma EVA,22000.00,9180.00,20,12-35m,False,juguetes,2.92,12820.00,58.2727,False
+378678779,Enterito manga larga celeste - T.12 mese...,18000.00,7650.00,50,36-59m,False,ropa,4.92,10350.00,57.5000,False
+378679154,Enterito manga larga celeste - T.18 mese...,18000.00,7280.00,100,0-11m,False,ropa,0.92,10720.00,59.5556,False
+366140377,Enterito manga larga rosa - T.12 meses,18000.00,8460.00,35,36-59m,False,ropa,4.92,9540.00,53.0000,False
+366137236,Enterito manga larga rosa - T.18 meses,18000.00,10170.00,35,0-11m,False,ropa,0.92,7830.00,43.5000,True
+366141452,Enterito manga larga rosa - T.6 meses,18000.00,11500.00,10,0-11m,False,ropa,0.92,6500.00,36.1111,True
+372960286,EXPLORA TUS EMOCIONES CON PLIM PLIM. CON...,24999.00,10610.00,35,0-11m,False,libros,0.92,14389.00,57.5583,False
+372958752,Figuras de baño Plim Plim,12000.00,6220.00,100,60-95m,False,juguetes,7.92,5780.00,48.1667,False
+372963494,Figuras semi articuladas Pack x 5 figura...,60000.00,31370.00,10,0-11m,False,juguetes,0.92,28630.00,47.7167,False
+372965598,Figuras semi articuladas Pack x2 figuras...,23000.00,11920.00,100,12-35m,False,juguetes,2.92,11080.00,48.1739,False
+306888587,Figuras semi articuladas Pack x2 figuras...,23000.00,13460.00,10,96-143m,False,juguetes,11.92,9540.00,41.4783,True
+306890898,"Globo 12"" Nuevo Plim Plim x 6 unidades",5109.00,2930.00,10,12-35m,False,cotillón,2.92,2179.00,42.6502,True
+306892047,"Globo premium 12"" Abejita x 6 unidades",4642.00,2670.00,100,12-35m,False,cotillón,2.92,1972.00,42.4817,True
+306893519,Gorro Homenajeado,2558.00,,100,0-11m,True,accesorios,0.92,,,False
+306894489,Imantados Fruta o Verdura. 6 personajes....,14000.00,6630.00,50,60-95m,False,manta,7.92,7370.00,52.6429,False
+307398744,Imantados Jugando con Abejita. 6 persona...,14000.00,8430.00,35,0-11m,False,manta,0.92,5570.00,39.7857,True
+307405010,Imantados La Orquesta. 6 personajes. Gom...,14000.00,8630.00,35,12-35m,False,manta,2.92,5370.00,38.3571,True
+307410058,Invitación Grande x 10 unidades,1025.00,540.00,100,96-143m,False,cotillón,11.92,485.00,47.3171,False
+307410867,"Juego de cartas ""Primeras palabras&...",15000.00,7880.00,50,36-59m,False,cartas,4.92,7120.00,47.4667,False
+307412847,"Juego de cartas ""Primeras palabras&...",15000.00,8440.00,50,36-59m,False,cartas,4.92,6560.00,43.7333,True
+307412982,"Juego de cartas ""Primeras palabras&...",15000.00,,50,36-59m,True,cartas,4.92,,,False
+307400989,"Juego de cartas ""Primeras palabras&...",15000.00,9040.00,10,60-95m,False,cartas,7.92,5960.00,39.7333,True
+307409078,Kit Imprimible Plim Plim Oficial © Decor...,8900.00,5590.00,35,0-11m,False,imprimibles,0.92,3310.00,37.1910,True
+307412382,Libro ¿Qué hacemos hoy? Rutinas. Tapa du...,32000.00,19190.00,20,60-95m,False,libros,7.92,12810.00,40.0312,True
+307413223,Libro ¿Qué le pasa al cerdito enojón? Ta...,32000.00,19170.00,35,0-11m,False,libros,0.92,12830.00,40.0938,True
+307966809,Libro ¿Qué sientes hoy?,38500.00,23970.00,50,36-59m,False,libros,4.92,14530.00,37.7403,True
+305786510,Libro Abejita Chiquitita. Tapa dura,32000.00,17360.00,50,36-59m,False,libros,4.92,14640.00,45.7500,False
+305790321,Libro Aprende Jugando con Plim Plim - Pr...,9999.00,4240.00,20,36-59m,False,libros,4.92,5759.00,57.5958,False
+307967818,Libro Aprende Jugando con Plim Plim - Pr...,9999.00,4840.00,10,96-143m,False,libros,11.92,5159.00,51.5952,False
+305707377,Libro Aprende Jugando con Plim Plim - Pr...,9999.00,4420.00,35,0-11m,False,libros,0.92,5579.00,55.7956,False
+307970029,Libro Aprende jugando con Plim Plim. Inc...,20000.00,8470.00,10,0-11m,False,libros,0.92,11530.00,57.6500,False
+307969597,Libro Cuentos cortos para dormir,20000.00,9880.00,35,36-59m,False,libros,4.92,10120.00,50.6000,False
+305729108,Libro Cuentos cortos para viajar con Pli...,20000.00,10780.00,20,0-11m,False,libros,0.92,9220.00,46.1000,False
+307972007,Libro de cartón y goma Eva ¡A bañarse!,18000.00,7360.00,35,12-35m,False,libros,2.92,10640.00,59.1111,False
+305763612,Libro de cartón y goma Eva ¡A dejar el p...,18000.00,11410.00,10,0-11m,False,libros,0.92,6590.00,36.6111,True
+307982199,Libro de cartón y goma Eva ¡A lavarse lo...,18000.00,9300.00,20,36-59m,False,libros,4.92,8700.00,48.3333,False
+305766185,Libro de cartón y goma Eva ¡Adiós al chu...,18000.00,10330.00,100,60-95m,False,libros,7.92,7670.00,42.6111,True
+307982630,Libro Descubre el mundo con Plim Plim,9999.00,5360.00,35,0-11m,False,libros,0.92,4639.00,46.3946,False
+307971427,Libro Descubre tus emociones. Incluye es...,32000.00,17430.00,20,96-143m,False,libros,11.92,14570.00,45.5312,False
+306880350,Libro El mundo de las emociones,14499.00,9390.00,35,36-59m,False,libros,4.92,5109.00,35.2369,True
+306883908,Libro el mundo de las emociones 2,20000.00,,35,36-59m,True,libros,4.92,,,False
+306885246,Libro Hábitos positivos. Higiene,14499.00,7680.00,100,0-11m,False,libros,0.92,6819.00,47.0308,False
+306878247,Libro Hábitos positivos. Para crecer,14499.00,8030.00,20,0-11m,False,libros,0.92,6469.00,44.6169,True
+306886141,Libro La Hora del Baño con juguetes,32000.00,,100,36-59m,True,libros,4.92,,,False
+372945269,Libro Los Colores de Plim Plim,7999.00,3290.00,35,12-35m,False,libros,2.92,4709.00,58.8699,False
+366142722,Libro Plim Plim - Cuentos clásicos para...,17499.00,10230.00,100,60-95m,False,libros,7.92,7269.00,41.5395,True
+372953103,Libro Plim Plim - Para colorear. Héroes...,7999.00,3280.00,35,60-95m,False,libros,7.92,4719.00,58.9949,False
+372955027,Libro Plim Plim La granja - ¡A colorear...,4800.00,2950.00,10,36-59m,False,libros,4.92,1850.00,38.5417,True
+372956833,Libro Plim Plim Las Estaciones - ¡A colo...,4800.00,2760.00,50,0-11m,False,libros,0.92,2040.00,42.5000,True

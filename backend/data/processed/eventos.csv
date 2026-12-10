@@ -1,6 +1,7 @@
 evento_id,nombre_evento,canal_id
-EV01,Show Teatral Luna Park,CH01
-EV02,Feria Familiar Bebés,CH01
-EV03,Feria Distrital de Baja Rotación,CH01
-EV04,Activación Parque Centenario,CH01
-EV05,CyberPlim Virtual,CH02
+EV01,Feria Inclusiva,CH01
+EV02,Expo mamá,CH01
+EV03,Teatro Broadway,CH01
+EV04,Mar del Plata,CH01
+EV05,Cine Teatro Helios,CH02
+EV06,Lomas Coliseo,CH01
