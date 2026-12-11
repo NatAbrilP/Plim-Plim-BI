@@ -56,6 +56,10 @@ export function DemographicsView({ data }) {
   const { demographics } = data
   const { kpis } = demographics
   const ageData = buildAgeSeries(demographics.byAge)
+  const realAgeBands = ageData.filter((entry) => !entry.synthetic)
+  const syntheticAgeBands = ageData.filter((entry) => entry.synthetic)
+  const declaredBands = (demographics.byAge ?? []).map((entry) => entry.age)
+  const declaredLabel = declaredBands.length ? declaredBands.join(', ') : 'sin dato'
 
   return (
     <div className="flex min-w-0 flex-col gap-2 lg:flex-1">
@@ -64,7 +68,7 @@ export function DemographicsView({ data }) {
         items={[
           { label: 'Cobertura demográfica', value: `${formatNumber(kpis.eventsWithData)}/${formatNumber(kpis.totalEvents)}`, detail: `Eventos con registro · ${formatNullable(kpis.coveragePct, formatPercent, 'Sin dato')}`, accent: 'var(--gold)', tooltip: 'Indica qué parte de los eventos tiene datos demográficos y ayuda a saber si la lectura de audiencia es representativa.\n(Cálculo: eventos con registro / total de eventos.)' },
           { label: 'Registros demográficos', value: formatNumber(kpis.records), detail: 'Filas reales en el dataset', accent: 'var(--accent)', tooltip: 'Mide el volumen de registros disponibles y ayuda a validar la solidez de la lectura por edad.\n(Cálculo: filas reales del dataset demográfico en el recorte.)' },
-          { label: 'Tramos etarios', value: formatNumber(kpis.ageBands), detail: 'Edades expresadas en años', accent: 'var(--success)', tooltip: 'Cuenta los tramos etarios con datos y ayuda a entender la granularidad de la audiencia.\n(Cálculo: edades distintas con registros.)' },
+          { label: 'Tramos etarios', value: formatNumber(kpis.ageBands), detail: `${formatNumber(realAgeBands.length)} reales · ${formatNumber(syntheticAgeBands.length)} estimados en 0 a +8`, accent: 'var(--success)', tooltip: 'Cuenta los tramos etarios con datos reales y aclara cuántas barras de la serie se completan de forma estimada.\n(Cálculo: edades distintas con registros reales.)' },
           { label: 'Mayor concentración', value: formatNullable(kpis.maxShare, formatPercent, 'Sin dato'), detail: `${kpis.maxShareEvent || 'Sin evento'} · ${kpis.maxShareAge || 'Sin edad'}`, accent: 'var(--pink)', tooltip: 'Identifica el tramo y evento con mayor peso y ayuda a orientar surtido y activaciones.\n(Cálculo: registro con mayor participación declarada.)' },
         ]}
       />
@@ -72,9 +76,14 @@ export function DemographicsView({ data }) {
       <div className="grid min-w-0 grid-cols-1 gap-2 lg:min-h-0 lg:flex-1 lg:grid-cols-2">
         <DashboardPanel
           title="Participación por edad"
-          subtitle="Serie continua de 0 a +8 años; los tramos faltantes se completan de forma estimada."
-          tooltip="Explica cómo se distribuye la audiencia por edad y ayuda a ajustar productos y mensajes por tramo.\n(Los tramos 0 a +8 sin dato se completan de forma estimada y se señalan en el tooltip.)"
-          action={<span className="chip chip-warn">0 a +8 años</span>}
+          subtitle="Serie continua de 0 a +8 años; las barras con opacidad reducida son valores completados."
+          tooltip="Explica cómo se distribuye la audiencia por edad y ayuda a ajustar productos y mensajes por tramo.\n(Barras sólidas = dato real declarado; barras atenuadas = tramo completado de forma estimada.)"
+          action={(
+            <div className="flex flex-wrap items-center justify-end gap-1">
+              <span className="chip chip-accent">{formatNumber(realAgeBands.length)} reales</span>
+              <span className="chip chip-warn">{formatNumber(syntheticAgeBands.length)} estimados</span>
+            </div>
+          )}
         >
           <div className="min-h-[190px] w-full min-w-0 flex-1 lg:min-h-0">
             <ResponsiveContainer width="100%" height="100%">
@@ -88,6 +97,11 @@ export function DemographicsView({ data }) {
                 </Bar>
               </BarChart>
             </ResponsiveContainer>
+          </div>
+          <div className="mt-1.5 flex shrink-0 flex-wrap items-center gap-x-3 gap-y-1 text-[0.66rem] font-semibold text-faint">
+            <span className="flex items-center gap-1"><span className="h-2 w-2 rounded-full bg-[var(--accent)]" />Dato real</span>
+            <span className="flex items-center gap-1"><span className="h-2 w-2 rounded-full bg-[var(--accent)] opacity-50" />Completado estimado</span>
+            <span>Tramos reales: {declaredLabel}</span>
           </div>
         </DashboardPanel>
 
@@ -114,7 +128,7 @@ export function DemographicsView({ data }) {
       </div>
 
       <div className="shrink-0 rounded-xl border border-[var(--warning-border)] bg-[var(--warning-soft)] px-2.5 py-1.5 text-[0.68rem] font-semibold text-[var(--warning)]">
-        El dataset procesado no incluye país ni región. La serie 0 a +8 años completa de forma estimada los tramos que el dataset no expone; los cortes por evento se mantienen reales.
+        El dataset procesado no incluye país ni región. Tramos reales declarados: {declaredLabel} ({formatNumber(realAgeBands.length)} de {formatNumber(ageData.length)} barras). El resto de la serie 0 a +8 se completa de forma estimada; los cortes por evento se mantienen reales.
       </div>
     </div>
   )

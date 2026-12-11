@@ -1,10 +1,11 @@
 import { formatAgeRange } from './age'
 import { cleanProductName } from './dashboardFormat'
 import { formatShortDate } from './format'
+import { DATA_FILES, MARGIN_THRESHOLD, PERCENT_SCALE_THRESHOLD, PROCESSED_DATA_DIR } from '../config/dataMapping'
 
-const DATA_BASE = `${import.meta.env.BASE_URL || '/'}data/processed/`
+const DATA_BASE = `${import.meta.env.BASE_URL || '/'}${PROCESSED_DATA_DIR}/`
 
-export const MARGIN_THRESHOLD = 45
+export { MARGIN_THRESHOLD }
 
 export const CHART_THEME = {
   blue: '#38bdf8',
@@ -172,17 +173,17 @@ let cache
 
 async function loadRaw() {
   const [report, metricas, ventas, detalle, stock, recomendaciones, catalogoProcesado, catalogoEnriquecido, eventos, canales, demografia] = await Promise.all([
-    fetchJson('reporte_control_gestion.json'),
-    fetchText('metricas_categoria.csv').then(parseCsv),
-    fetchText('ventas.csv').then(parseCsv),
-    fetchText('detalle_ventas.csv').then(parseCsv),
-    fetchText('stock_final.csv').then(parseCsv),
-    fetchText('recomendaciones_productos.csv').then(parseCsv),
-    fetchText('catalogo_procesado.csv').then(parseCsv),
-    fetchText('catalogo_enriquecido.csv').then(parseCsv),
-    fetchText('eventos.csv').then(parseCsv),
-    fetchText('canales.csv').then(parseCsv),
-    fetchText('demografia_evento.csv').then(parseCsv),
+    fetchJson(DATA_FILES.report),
+    fetchText(DATA_FILES.categories).then(parseCsv),
+    fetchText(DATA_FILES.sales).then(parseCsv),
+    fetchText(DATA_FILES.saleLines).then(parseCsv),
+    fetchText(DATA_FILES.stock).then(parseCsv),
+    fetchText(DATA_FILES.recommendations).then(parseCsv),
+    fetchText(DATA_FILES.catalog).then(parseCsv),
+    fetchText(DATA_FILES.enrichedCatalog).then(parseCsv),
+    fetchText(DATA_FILES.events).then(parseCsv),
+    fetchText(DATA_FILES.channels).then(parseCsv),
+    fetchText(DATA_FILES.demographics).then(parseCsv),
   ])
 
   return { report, metricas, ventas, detalle, stock, recomendaciones, catalogoProcesado, catalogoEnriquecido, eventos, canales, demografia }
@@ -439,7 +440,7 @@ export function buildRetailDashboard(raw) {
         eventName: event?.nombre_evento || 'Sin evento',
         age: formatAgeRange(row.rango_etario_objetivo),
         rawAge: row.rango_etario_objetivo || 'Sin dato',
-        sharePct: share === null ? null : share <= 1 ? share * 100 : share,
+        sharePct: share === null ? null : share <= PERCENT_SCALE_THRESHOLD ? share * 100 : share,
       }
     })
     .filter((row) => row.sharePct !== null)
@@ -519,7 +520,7 @@ export function buildRetailDashboard(raw) {
   return {
     source: {
       code: 'backend/data/processed',
-      files: ['reporte_control_gestion.json', 'metricas_categoria.csv', 'ventas.csv', 'detalle_ventas.csv', 'stock_final.csv', 'recomendaciones_productos.csv', 'catalogo_procesado.csv', 'catalogo_enriquecido.csv'],
+      files: Object.values(DATA_FILES),
     },
     kpis: {
       totalRevenue,
@@ -531,7 +532,7 @@ export function buildRetailDashboard(raw) {
       excludedCategories: categoriesWithoutCost.length,
     },
     quality: {
-      activeProducts: toNumber(report.diagnostico_calidad?.productos_activos_catalogo) ?? 0,
+      activeProducts: toNumber(report.diagnostico_calidad?.productos_activos_catalogo) ?? publicProductRows.length,
       quarantineProducts: toNumber(report.diagnostico_calidad?.productos_cuarentenados_sin_id) ?? quarantineProducts.length,
       noCostProducts: toNumber(report.diagnostico_calidad?.productos_bloqueados_sin_costo) ?? noCostProducts.length,
     },

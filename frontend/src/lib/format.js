@@ -1,6 +1,8 @@
+import { CURRENCY_CODE } from '../config/dataMapping'
+
 const currency = new Intl.NumberFormat('es-AR', {
   style: 'currency',
-  currency: 'ARS',
+  currency: CURRENCY_CODE,
   maximumFractionDigits: 0,
 })
 

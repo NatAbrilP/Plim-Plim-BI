@@ -1,8 +1,9 @@
 import { loadDatasets } from '../services/plimApi'
+import { MARGIN_THRESHOLD } from '../config/dataMapping'
 import { AGE_BAND_LABELS, formatAgeRange } from './age'
 
 export const AGE_RANGES = AGE_BAND_LABELS
-export const MARGIN_THRESHOLD = 45
+export { MARGIN_THRESHOLD }
 
 const sum = (items, getter) => items.reduce((total, item) => total + (getter(item) || 0), 0)
 

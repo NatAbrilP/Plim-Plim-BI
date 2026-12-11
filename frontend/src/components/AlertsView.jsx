@@ -88,14 +88,17 @@ function MarginAlertsList({ data }) {
   const { products } = data
   const under = [...(products.underThreshold || [])].sort((a, b) => (a.marginPct ?? Infinity) - (b.marginPct ?? Infinity))
   const noCost = (products.withoutCost || []).filter((product) => !under.some((item) => item.key === product.key))
+  const totalAlerts = under.length + noCost.length
   const rows = [...under, ...noCost].slice(0, 12)
+  const visibleAlerts = rows.length
+  const hiddenAlerts = Math.max(0, totalAlerts - visibleAlerts)
 
   return (
     <DashboardPanel
       title="Alertas de margen por producto"
       subtitle="Ordenadas por margen en peligro; los productos sin costo se listan al final."
       tooltip="Prioriza productos con margen bajo o sin costo y ayuda a ordenar la revisión comercial.\n(Cálculo: margen real ascendente; sin costo al final.)"
-      action={<span className={`chip ${rows.length ? 'chip-danger' : 'chip-success'}`}>{formatNumber(rows.length)} para revisar</span>}
+      action={<span className={`chip ${totalAlerts ? 'chip-danger' : 'chip-success'}`}>{totalAlerts ? `${formatNumber(totalAlerts)} para revisar` : 'Sin alertas'}</span>}
       className="h-full"
     >
       {rows.length ? (
@@ -119,6 +122,11 @@ function MarginAlertsList({ data }) {
       ) : (
         <div className="empty-state min-h-[180px] flex-1 lg:min-h-0">Sin productos en alerta para los filtros actuales.</div>
       )}
+      {totalAlerts ? (
+        <p className="mt-1 shrink-0 text-[0.66rem] font-semibold leading-snug text-faint">
+          Mostrando {formatNumber(visibleAlerts)} de {formatNumber(totalAlerts)} alertas{hiddenAlerts ? ` · ${formatNumber(hiddenAlerts)} adicionales fuera de la lista` : ''}.
+        </p>
+      ) : null}
     </DashboardPanel>
   )
 }

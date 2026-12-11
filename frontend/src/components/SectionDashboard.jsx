@@ -4,6 +4,7 @@ import { EventsView } from './EventsView'
 import { InventoryView } from './InventoryView'
 import { MetricTooltip } from './MetricTooltip'
 import { ProductsView } from './ProductsView'
+import { formatNumber } from '../lib/format'
 
 const VIEWS = {
   'inventario-logistica': InventoryView,
@@ -13,9 +14,18 @@ const VIEWS = {
   'recomendaciones-alertas': AlertsView,
 }
 
+function sectionSubtitle(section, data) {
+  if (section.id !== 'eventos-ventas' || !data?.events) return section.subtitle
+  const totalEvents = data.events.totalEvents ?? data.events.all?.length ?? 0
+  const activeEvents = data.events.count ?? data.events.rows?.length ?? 0
+  if (!totalEvents) return 'Rendimiento de eventos, tickets y ventas por evento.'
+  return `Rendimiento de ${formatNumber(totalEvents)} eventos en catálogo (${formatNumber(activeEvents)} con ventas en el recorte), tickets y ventas por evento.`
+}
+
 export function SectionDashboard({ section, index, active, officeMode, data, loading, error }) {
   const highlighted = officeMode && active
   const View = VIEWS[section.id]
+  const subtitle = sectionSubtitle(section, data)
 
   return (
     <section
@@ -35,11 +45,11 @@ export function SectionDashboard({ section, index, active, officeMode, data, loa
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
               <h2 id={`${section.id}-title`} className="text-sm font-black tracking-tight text-strong sm:text-base">
-                <MetricTooltip label={section.title} text={section.subtitle}>{section.title}</MetricTooltip>
+                <MetricTooltip label={section.title} text={subtitle}>{section.title}</MetricTooltip>
               </h2>
               <span className="chip !py-0.5 !text-[0.62rem]">Sección {index + 1}</span>
             </div>
-            <p className="panel-subtitle mt-0.5 text-[0.74rem] leading-snug text-muted">{section.subtitle}</p>
+            <p className="panel-subtitle mt-0.5 text-[0.74rem] leading-snug text-muted">{subtitle}</p>
           </div>
         </div>
         <span className={`chip shrink-0 self-start sm:self-center ${error ? 'chip-warn' : 'chip-success'}`}>

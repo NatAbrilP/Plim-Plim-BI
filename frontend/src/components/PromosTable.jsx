@@ -1,5 +1,6 @@
 import { formatCurrency, formatNumber, formatPercent } from '../lib/format'
 import { formatAgeRange } from '../lib/age'
+import { MARGIN_THRESHOLD } from '../config/dataMapping'
 import { InventoryActions } from './Charts'
 
 function Stat({ label, value, color }) {
@@ -68,7 +69,7 @@ export function PromosTable({ promos, stats, actionGroups, totalStock }) {
                     <td className="px-3 py-2.5 text-right font-semibold tabular-nums text-slate-600">{promo.price ? formatCurrency(promo.price) : '—'}</td>
                     <td className="px-3 py-2.5 text-right font-semibold tabular-nums text-slate-600">{missing ? '—' : formatCurrency(promo.cost)}</td>
                     <td className="px-3 py-2.5 text-right">
-                      <span className={`font-black tabular-nums ${missing ? 'text-slate-300' : promo.margin < 45 ? 'text-amber-500' : 'text-plim-green'}`}>
+                      <span className={`font-black tabular-nums ${missing ? 'text-slate-300' : promo.margin < MARGIN_THRESHOLD ? 'text-amber-500' : 'text-plim-green'}`}>
                         {missing ? '—' : formatPercent(promo.margin)}
                       </span>
                     </td>

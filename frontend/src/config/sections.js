@@ -28,7 +28,7 @@ export const SECTIONS = [
     id: 'eventos-ventas',
     code: 'EV',
     title: 'Eventos y Ventas',
-    subtitle: 'Rendimiento de los 6 escenarios, tickets y ventas por evento.',
+    subtitle: 'Rendimiento de los eventos en catálogo, tickets y ventas por evento.',
     accent: '#dc2626',
     kpis: ['Eventos activos', 'Tickets emitidos', 'Ticket promedio', 'Unidades vendidas'],
     charts: [

@@ -1,4 +1,5 @@
 import { formatCompactCurrency, formatNumber, formatPercent } from '../lib/format'
+import { MARGIN_THRESHOLD } from '../config/dataMapping'
 import { DashboardPanel } from './DashboardPanel'
 
 export function ProductTablePanel({ products, search = '', className = '' }) {
@@ -31,7 +32,7 @@ export function ProductTablePanel({ products, search = '', className = '' }) {
             </thead>
             <tbody>
               {rows.map((product) => {
-                const isAlert = product.marginPct != null && product.marginPct < 45
+                const isAlert = product.marginPct != null && product.marginPct < MARGIN_THRESHOLD
                 return (
                   <tr key={product.key || product.id} className="border-t border-[var(--border)] align-top transition hover:bg-[var(--surface-soft)]">
                     <td className="max-w-[170px] px-2.5 py-2 font-bold leading-snug text-strong">{product.label || product.name}</td>
