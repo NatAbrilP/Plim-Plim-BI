@@ -150,19 +150,23 @@ export function EventsView({ data }) {
             action={<span className="chip chip-accent">Top: {eventChartData[0]?.name || 'Sin dato'}</span>}
             className="min-w-0"
           >
-            <div className="h-64 min-h-[260px] w-full min-w-0">
-              <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={eventChartData} margin={{ top: 8, right: 8, left: 0, bottom: 48 }}>
-                  <CartesianGrid stroke={chart.grid} strokeDasharray="3 3" opacity={0.65} vertical={false} />
-                  <XAxis dataKey="name" interval={0} angle={-22} textAnchor="end" height={72} tickLine={false} axisLine={false} tick={{ fill: chart.tick, fontSize: 11.5 }} tickFormatter={(value) => (value.length > 20 ? `${value.slice(0, 19)}…` : value)} />
-                  <YAxis width={62} tickLine={false} axisLine={false} tick={{ fill: chart.tick, fontSize: 12.5 }} tickFormatter={(value) => formatCompactCurrency(value)} />
-                  <Tooltip content={<EventTooltip />} cursor={{ fill: chart.cursor }} />
-                  <Bar dataKey="revenue" name="Ventas" radius={[8, 8, 0, 0]} maxBarSize={54} isAnimationActive={false}>
-                    {eventChartData.map((event, index) => <Cell key={event.id} fill={eventColors[index % eventColors.length]} />)}
-                  </Bar>
-                </BarChart>
-              </ResponsiveContainer>
-            </div>
+            {eventChartData.length ? (
+              <div className="h-64 min-h-[260px] w-full min-w-0">
+                <ResponsiveContainer width="100%" height="100%">
+                  <BarChart data={eventChartData} margin={{ top: 8, right: 8, left: 0, bottom: 48 }}>
+                    <CartesianGrid stroke={chart.grid} strokeDasharray="3 3" opacity={0.65} vertical={false} />
+                    <XAxis dataKey="name" interval={0} angle={-22} textAnchor="end" height={72} tickLine={false} axisLine={false} tick={{ fill: chart.tick, fontSize: 11.5 }} tickFormatter={(value) => (value.length > 20 ? `${value.slice(0, 19)}…` : value)} />
+                    <YAxis width={62} tickLine={false} axisLine={false} tick={{ fill: chart.tick, fontSize: 12.5 }} tickFormatter={(value) => formatCompactCurrency(value)} />
+                    <Tooltip content={<EventTooltip />} cursor={{ fill: chart.cursor }} />
+                    <Bar dataKey="revenue" name="Ventas" radius={[8, 8, 0, 0]} maxBarSize={54} isAnimationActive={false}>
+                      {eventChartData.map((event, index) => <Cell key={event.id} fill={eventColors[index % eventColors.length]} />)}
+                    </Bar>
+                  </BarChart>
+                </ResponsiveContainer>
+              </div>
+            ) : (
+              <div className="empty-state h-64 min-h-[260px] w-full min-w-0">Sin eventos para los filtros activos.</div>
+            )}
           </DashboardPanel>
         </div>
       </div>

@@ -1,5 +1,5 @@
 import { Bar, BarChart, CartesianGrid, Cell, LabelList, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
-import { formatCurrency, formatNumber, formatPercent } from '../lib/format'
+import { formatCompactCurrency, formatCurrency, formatNumber, formatPercent } from '../lib/format'
 import { MARGIN_THRESHOLD } from '../lib/retailDashboard'
 import { useTheme } from '../context/ThemeContext'
 import { DashboardPanel, TooltipShell } from './DashboardPanel'
@@ -33,7 +33,7 @@ export function MarginAlertsPanel({ categories, categoriesWithoutCost, alerts = 
       tooltip="Ayuda a priorizar la rentabilidad por categoría y detectar dónde revisar precio o costo.\n(Cálculo: margen bruto contra el umbral del 45%; las categorías sin costo se listan aparte.)"
       action={(
         <span className={`chip ${alertTotal > 0 ? 'chip-danger' : 'chip-success'}`}>
-          {alertTotal > 0 ? `${alertTotal} alertas` : 'Sin alertas'}
+          {alertTotal > 0 ? `${alertTotal} de ${sorted.length} categorías en alerta` : 'Sin alertas'}
         </span>
       )}
       className="h-full"
@@ -81,7 +81,10 @@ export function MarginAlertsPanel({ categories, categoriesWithoutCost, alerts = 
       <div className="mt-1.5 flex shrink-0 flex-wrap items-center gap-1 break-words rounded-xl border border-[var(--warning-border)] bg-[var(--warning-soft)] px-2 py-1.5 text-[0.68rem] font-semibold text-[var(--warning)]">
         <span className="font-black">Sin costo / No calculado:</span>
         {categoriesWithoutCost.length ? categoriesWithoutCost.map((category) => (
-          <span key={category.category} className="rounded-full bg-[var(--surface-soft)] px-2 py-0.5 font-bold">{category.category}</span>
+          <span key={category.category} className="rounded-full bg-[var(--surface-soft)] px-2 py-0.5 font-bold" title={`${formatNumber(category.units)} u. · ${formatCurrency(category.revenue)} de ventas`}>
+            {category.category}
+            <span className="ml-1 opacity-80">{formatNumber(category.units)} u. · {formatCompactCurrency(category.revenue)}</span>
+          </span>
         )) : <span>Sin categorías pendientes</span>}
       </div>
     </DashboardPanel>
